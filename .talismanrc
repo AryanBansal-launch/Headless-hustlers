@@ -1,0 +1,9 @@
+fileignoreconfig:
+  - filename: .github/workflows/secrets-scan.yml
+    ignore_detectors:
+      - filecontent
+  - filename: package-lock.json
+    checksum: dc4c0fbdf0518a118851caeaf6bee54baaa3b1b4a3c27a419911c9c693673867
+  - filename: package.json
+    checksum: dc4c0fbdf0518a118851caeaf6bee54baaa3b1b4a3c27a419911c9c693673867
+version: "1.0"
